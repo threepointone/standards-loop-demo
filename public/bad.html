@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign up · Standards Loop Demo</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header><a href="/">Standards Loop Demo</a></header>
+    <main>
+      <h1>Sign up</h1>
+      <!-- PLANTED PROBLEM (a11y): image with no alt text. -->
+      <img src="/chart.svg" width="320" height="120" />
+      <form action="/api/hello" method="get">
+        <!-- PLANTED PROBLEM (a11y): input with no label or accessible name. -->
+        <input type="text" name="name" />
+        <button type="submit">Join</button>
+      </form>
+      <!-- PLANTED PROBLEM (a11y): low-contrast text (see .fine-print in style.css). -->
+      <p class="fine-print">By joining you agree to receive exactly zero emails from this demo.</p>
+    </main>
+  </body>
+</html>
