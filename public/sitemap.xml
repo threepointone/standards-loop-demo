@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hosts here are placeholders: standards-loop re-roots every entry on the `site:` in STANDARDS.md. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://standards-loop-demo.example.workers.dev/</loc></url>
+  <url><loc>https://standards-loop-demo.example.workers.dev/pricing</loc></url>
+  <url><loc>https://standards-loop-demo.example.workers.dev/bad</loc></url>
+  <url><loc>https://standards-loop-demo.example.workers.dev/slow</loc></url>
+</urlset>
